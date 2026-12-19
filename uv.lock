@@ -92,7 +92,6 @@ name = "build123d"
 version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.12'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
     "python_full_version >= '3.11' and python_full_version < '3.11.5'",
 ]
@@ -104,14 +103,12 @@ dependencies = [
     { name = "fonttools", version = "4.69.1", source = { registry = "https://pypi.org/simple" } },
     { name = "ipython", version = "9.19.1", source = { registry = "https://pypi.org/simple" } },
     { name = "lib3mf", marker = "platform_machine != 'aarch64' or sys_platform != 'linux'" },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" } },
     { name = "ocp-gordon", version = "0.3.1", source = { registry = "https://pypi.org/simple" } },
     { name = "ocpsvg", version = "0.7.0", source = { registry = "https://pypi.org/simple" } },
     { name = "py-lib3mf", marker = "platform_machine == 'aarch64' and sys_platform == 'linux'" },
     { name = "requests" },
-    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" } },
     { name = "svgpathtools" },
     { name = "threejs-materials" },
     { name = "trianglesolver" },
@@ -121,6 +118,38 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/f4/a7/535fc195d42ccee97c90f37826cfe487b405125e31d4ba0f1a5ad9d0f966/build123d-0.14.0.tar.gz", hash = "sha256:6bece327297389b99d176c55116fb0a1f637692fbb7a31b9674cd13a72e35332", size = 26093781, upload-time = "2026-12-04T22:14:46.055Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b6/54/7fe391c5e36fb89b672cbda86694595d29d95d7e0e9d11b10d2f599f5a3a/build123d-0.14.0-py3-none-any.whl", hash = "sha256:d1707697e439dc0479e435caf44c1898dbaa435c896f063e13c4aad09e87edd6", size = 554524, upload-time = "2026-12-04T22:14:43.861Z" },
+]
+
+[[package]]
+name = "build123d"
+version = "0.15.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.12'",
+]
+dependencies = [
+    { name = "anytree" },
+    { name = "bd-materials" },
+    { name = "ezdxf" },
+    { name = "fonttools", version = "4.69.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "ipython", version = "9.19.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "lib3mf", marker = "platform_machine != 'aarch64' or sys_platform != 'linux'" },
+    { name = "nanocct" },
+    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" } },
+    { name = "ocp-gordon", version = "0.4.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "ocpsvg", version = "0.8.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "py-lib3mf", marker = "platform_machine == 'aarch64' and sys_platform == 'linux'" },
+    { name = "requests" },
+    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "svgpathtools" },
+    { name = "threejs-materials" },
+    { name = "trianglesolver" },
+    { name = "typing-extensions" },
+    { name = "webcolors" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/f5/c4/d09953e9ae2b51185881831d99ab6ec38eaacc81515de8264048695e065a/build123d-0.15.0.tar.gz", hash = "sha256:15d00162c7f9801bb419599e683dc3299309152c9e383ee6e227733d136e87bc", size = 26306995, upload-time = "2026-12-18T20:25:18.528Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2e/3f/93270c0945fde40a6a36e7f6205eecc98d6d1b149ef9732642c65ed7df47/build123d-0.15.0-py3-none-any.whl", hash = "sha256:0dbcebd8a3bcaf2a8b5fe093fdad9017c214c45a1a46d96a975a408f56ff6748", size = 579411, upload-time = "2026-12-18T20:25:16.585Z" },
 ]
 
 [[package]]
@@ -166,7 +195,6 @@ name = "cadquery-ocp-novtk"
 version = "8.0.1.1.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.12'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
     "python_full_version >= '3.11' and python_full_version < '3.11.5'",
 ]
@@ -212,7 +240,6 @@ name = "cadquery-ocp-proxy"
 version = "8.0.1.1.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.12'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
     "python_full_version >= '3.11' and python_full_version < '3.11.5'",
 ]
@@ -555,7 +582,8 @@ dependencies = [
 [package.dev-dependencies]
 test = [
     { name = "build123d", version = "0.12.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.11'" },
-    { name = "build123d", version = "0.14.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.11'" },
+    { name = "build123d", version = "0.14.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.11.*'" },
+    { name = "build123d", version = "0.15.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pytest" },
 ]
 
@@ -883,6 +911,22 @@ wheels = [
 ]
 
 [[package]]
+name = "nanocct"
+version = "8.0.2.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" } },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/47/de/5e1c2e13f02cbfae587944239a44fde2457765119b1ef643981f95e5c6a9/nanocct-8.0.2.2-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:4653041c34a18733d7016d7d6daac1889605b9056a64263b9af0e4f5b1b29fac", size = 49682992, upload-time = "2026-12-14T13:11:11.199Z" },
+    { url = "https://files.pythonhosted.org/packages/49/4c/66231c0d98c35c9b000e022d22fc10aec638e9038e61737a6abd03e9f589/nanocct-8.0.2.2-cp312-abi3-macosx_11_0_x86_64.whl", hash = "sha256:696157e48109d4ca28b8d944a4d1d2ec16a76d5e6a2a4ab3bce8ea55a08fee8c", size = 54247940, upload-time = "2026-12-14T13:11:27.996Z" },
+    { url = "https://files.pythonhosted.org/packages/76/da/3e89e24d25685f909908a09eee83f2091e0f2ccea46f210e71d3df1a1431/nanocct-8.0.2.2-cp312-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:347bc6ac9ea74b4bc6cd85959027033cd3018ba5d90799abaf7bf33cd9b9c97e", size = 50067350, upload-time = "2026-12-14T13:11:44.779Z" },
+    { url = "https://files.pythonhosted.org/packages/f6/c2/2e792677dd5ba9dc26b1f25c2215f17785311e4b9c7a0fabeb29fab7f4d7/nanocct-8.0.2.2-cp312-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:05d7f2b6128a12ba73fbdabec3f190ba0d5c028b1adc9d7a2b7649962c0d7b6b", size = 55303557, upload-time = "2026-12-14T13:12:02.426Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/d3/eae71f9502fa4a1704395417c4fbd134ae5b488949d7fec32e2f6120faa8/nanocct-8.0.2.2-cp312-abi3-pyemscripten_2026_0_wasm32.whl", hash = "sha256:e95fe9e8512285a76e9c836ff4b088593a233ee903dc22c614128c6c34e16c05", size = 29767515, upload-time = "2026-12-14T13:12:13.78Z" },
+    { url = "https://files.pythonhosted.org/packages/02/f0/864e7d6dd2ae371c1c5fc6e3019caf705b9a4557f7466371e342f3bce251/nanocct-8.0.2.2-cp312-abi3-win_amd64.whl", hash = "sha256:19d3967ee25ff77529068bc7cf5c89c6d0c0c46537548a5ce7aacdc06053bbf6", size = 54699542, upload-time = "2026-12-14T13:12:31.099Z" },
+]
+
+[[package]]
 name = "numpy"
 version = "2.2.6"
 source = { registry = "https://pypi.org/simple" }
@@ -1128,20 +1172,34 @@ name = "ocp-gordon"
 version = "0.3.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.12'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
     "python_full_version >= '3.11' and python_full_version < '3.11.5'",
 ]
 dependencies = [
     { name = "cadquery-ocp-proxy", version = "8.0.1.1.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
-    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" } },
+    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/35/b2/66ed6601660648ad5bf84a571460cd57e9db4b28c6833c55e229211a418d/ocp_gordon-0.3.1.tar.gz", hash = "sha256:e55e695fd421e4dc10fe91636e7f2fa376ad81572faaf74e7bbed4b78c7918b7", size = 114168, upload-time = "2026-09-09T03:42:12.379Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/3e/dc/ffc8307cd048f4f1e28d95cff6fe694af74f2bae771af6da272701d9646a/ocp_gordon-0.3.1-py3-none-any.whl", hash = "sha256:5df14c38032dcca582ba788e53f8d2e8b39a646a5ea786a0309e8494b3061a81", size = 52347, upload-time = "2026-09-09T03:42:11.083Z" },
+]
+
+[[package]]
+name = "ocp-gordon"
+version = "0.4.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.12'",
+]
+dependencies = [
+    { name = "nanocct" },
+    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" } },
+    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" } },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e0/6e/3e37ca4aa1f9c57998cb8fdda78c9202990638ab5b498a240e3f71a38bf1/ocp_gordon-0.4.0.tar.gz", hash = "sha256:be205daa5559370189604ba3394302adde24be297477cf168677a1188d773601", size = 114182, upload-time = "2026-12-09T03:32:11.072Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ec/74/43308315ee5c573e20000b5c1e13206d1e09592124b90af56613c45f7273/ocp_gordon-0.4.0-py3-none-any.whl", hash = "sha256:7cbe4bde4d542b0b1c464055a4ec04487146a6a0c39d34ae864eb8ae042c1e92", size = 52458, upload-time = "2026-12-09T03:32:09.794Z" },
 ]
 
 [[package]]
@@ -1165,7 +1223,6 @@ name = "ocpsvg"
 version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.12'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12'",
     "python_full_version >= '3.11' and python_full_version < '3.11.5'",
 ]
@@ -1176,6 +1233,22 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/77/93/6731a317aca67604914e69f4d92d544c5637c89d8fd54e5dde9ddbc93561/ocpsvg-0.7.0.tar.gz", hash = "sha256:e8a03495e873943398df61e1cd02bd0d6f0f206665a2c9f86430b75bd2ecc152", size = 54507, upload-time = "2026-09-12T09:15:23.124Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f1/a5/4143c35ee979c5decc985ba4621f50fae1ec6977adf8ab0429c2a74be668/ocpsvg-0.7.0-py3-none-any.whl", hash = "sha256:a476bb48b6b2e2d9f1f3a6356fde579373d681618b39a6ad9c99a808a0113997", size = 20946, upload-time = "2026-09-12T09:15:21.842Z" },
+]
+
+[[package]]
+name = "ocpsvg"
+version = "0.8.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.12'",
+]
+dependencies = [
+    { name = "nanocct" },
+    { name = "svgelements" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/60/9d/f6deff5f65acb3129f62980d469920d4ee6b1504c5306d26505d56bfdc31/ocpsvg-0.8.0.tar.gz", hash = "sha256:8224482ab0a598f65953e7eab64e1761b81af0d5f66dbdc716c15a6283c32584", size = 55112, upload-time = "2026-12-10T09:53:01.988Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e8/02/a94d0cd04960968214b8cb29cd332b3c6c5c2355074a372e9d36b8df9670/ocpsvg-0.8.0-py3-none-any.whl", hash = "sha256:7e39f424176f8cf7201e01719c51c82c24613eafc58df1a872523c6877db1dad", size = 20981, upload-time = "2026-12-10T09:53:00.91Z" },
 ]
 
 [[package]]
